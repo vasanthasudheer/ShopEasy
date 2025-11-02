@@ -1,0 +1,9 @@
+<h2>Login</h2>
+<form [formGroup]="loginForm">
+  <label for="username">Username:</label>
+  <input id="username" formControlName="username" type="text" />
+
+  <label for="password">Password:</label>
+  <input id="password" formControlName="password" type="password" />
+
+  <button type="button" (click)="onlogin()">Login</button>  
